@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-11-23T06:40:44Z",
+ "updated": "2026-11-29T07:06:53Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -1146,7 +1146,7 @@
   "dusseldorf-2027": {"s":"open","note":"Registration for 2027 is open on the organiser's site (Datasport); entry closes 4 Apr 2027, late entries from 7 Apr.","src":"https://www.uniper-duesseldorfmarathon.de/wettbewerbe/marathon","checked":"2026-11-20"},
   "lochness-2027": {"s":"open","note":"General entry for 2027 is open (the 2026 race sold out of general entries by 1 April 2026; charity places remained).","src":"https://caledoniangroupevents.co.uk/loch-ness-marathon/event-info/faqs","checked":"2026-11-20"},
   "bordeaux-2027": {"s":"not-open","note":"Organiser site shows 'Prochaine édition en 2027' with pre-registration only; 2027 date and prices not announced (checked 21 Nov 2026).","src":"https://www.marathon-de-bordeaux-ag2r-la-mondiale.fr/","checked":"2026-11-20"},
-  "turin-2026": {"s":"open","note":"Online entry is closed; you can still enter at the Green Pea Marathon Village on 27–28 November (€130).","src":"https://www.torinocitymarathon.it/","checked":"2026-11-23"},
+  "turin-2026": {"s":"closed","note":"Entry has closed: online entry ended earlier and the last chance was at the Green Pea Marathon Village on 27–28 November.","src":"https://www.torinocitymarathon.it/","checked":"2026-11-29"},
   "funchal-2027": {"s":"open","note":"Registration open until 31 Dec 2026 on the AARAM platform; €75 until 30 Nov, then €90 (checked 21 Nov 2026).","src":"https://plataforma.atletismodamadeira.pt/eventos/maratona-do-funchal-2027/maratona-do-funchal-42km-4b","checked":"2026-11-20"},
   "belgrade-2027": {"s":"open","note":"Online registration open until 31 March 2027 (late entry at the EXPO from 14 April); current tier Midway Pass €70 to 30 Nov 2026.","src":"https://europeanrunningchampionships.com/runner-information","checked":"2026-11-20"},
   "bucharest-2027": {"s":"open","note":"2027 registration open on njuko; current tier 200 RON (26 Oct – 31 Dec 2026).","src":"https://bucharest-marathon.com/en/taxe-bucharest-marathon-halfmarathon-10k-popular-race/","checked":"2026-11-20"},

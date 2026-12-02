@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-01T13:13:20Z",
+ "updated": "2026-12-02T06:31:27Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -1073,6 +1073,7 @@
  "entryStatus": {
   "nicecannes-2027": {"s":"open","note":"Registration for the 7 November 2027 race opened on 12 November 2026; the race usually sells out more than six months ahead.","src":"https://www.marathon06.com/2027/","checked":"2026-11-13"},
   "miami-2027": {"s":"soldout","note":"General registration is sold out. The waitlist closed on 30 September 2026 and freed-up places go out by lottery; travel packages may still be available.","src":"https://www.themiamimarathon.com/registration/","checked":"2026-11-09"},
+  "jakarta-2027": {"s":"open","note":"International registration (foreign runners, Open category, IDR 1,814,900) is on sale on JAKIM.id until 31 December 2026, while places last.","src":"https://jakim.id/registration?source=web","checked":"2026-12-02"},
   "dubai-2027": {"s":"open","note":"Registration for the 26th edition is open.","src":"https://www.dubaimarathon.org/","checked":"2026-11-30"},
   "antwerp-2027": {"s":"open","note":"Registration for the 24 October 2027 race is open (marathon €115 plus a 7% service fee).","src":"https://antwerpmarathon.com/en/edition-2027","checked":"2026-11-30"},
   "lyon-2027": {"s":"open","note":"Registration for the 3 October 2027 race is open.","src":"https://www.runinlyon.com/en","checked":"2026-11-09"},

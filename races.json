@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-04T06:52:59Z",
+ "updated": "2026-12-04T06:57:39Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -1100,7 +1100,7 @@
   "eindhoven-2027": {"s":"not-open","note":"Not open yet; interest list on the official website.","src":"https://asmlmarathoneindhoven.nl/en/","checked":"2026-10-19"},
   "abudhabi-2026": {"s":"open","note":"Registration for 2026 is open.","src":"https://www.adnocabudhabimarathon.com/","checked":"2026-12-04"},
   "barcelona-2027": {"s":"soldout","note":"Sold out with a record 37,000 entries; registration closed about four and a half months before race day (organiser, 1 November 2026).","src":"https://zurichmaratobarcelona.es/en/2026/11/01/zurich-marato-de-barcelona-makes-history-with-37000-entries-sold-becoming-spains-most-popular-marathon/","checked":"2026-11-18"},
-  "berlin-2027": {"s":"ballot-closed","note":"The lottery ran 1 October – 12 November 2026; results are emailed on 3 December.","src":"https://www.generali-berlin-marathon.com/en/registration/run","checked":"2026-11-13"},
+  "berlin-2027": {"s":"ballot-closed","note":"The lottery ran 1 October – 12 November 2026; results were emailed on 3 December.","src":"https://www.generali-berlin-marathon.com/en/registration/run","checked":"2026-11-13"},
   "dublin-2027": {"s":"ballot-closed","note":"The 2027 general ballot ran 12–17 November 2026.","src":"https://irishlifedublinmarathon.ie/","checked":"2026-11-18"},
   "bigsur-2027": {"s":"ballot-closed","note":"Drawing winners were announced on 8 September 2026.","src":"https://www.bigsurmarathon.org/register/","checked":"2026-10-10"},
   "boston-2027": {"s":"closed","note":"Qualifier registration closed on 18 September 2026; acceptances were sent in early October.","src":"https://marathonhandbook.com/boston-marathon-2027-registration-qualifier-lottery/","checked":"2026-10-10"},
@@ -1132,7 +1132,7 @@
   "shanghai-2026": {"s":"ballot-closed","note":"Lottery results were announced on 30 June.","src":"https://english.shanghai.gov.cn/en-SportsEvents/20260427/8152288074a44b44a7efbfd4b0b67797.html","checked":"2026-10-10"},
   "singapore-2026": {"s":"closed","note":"Registration closed on 30 September; local full-marathon places sold out in August. Now called the BYD Singapore International Marathon.","src":"https://littlebigreddot.com/singapore-international-marathon-2026-registration-route-fees/","checked":"2026-10-10"},
   "stockholm-2027": {"s":"open","note":"Sold in price waves; the price rises on 2 November.","src":"https://stockholmmarathon.se/eng/eng-lopare/","checked":"2026-10-10"},
-  "sydney-2027": {"s":"ballot-closed","note":"The ballot closed on 19 October 2026; successful applicants are told on 3 November.","src":"https://www.tcssydneymarathon.com/sign-up","checked":"2026-10-19"},
+  "sydney-2027": {"s":"ballot-closed","note":"The ballot closed on 19 October 2026; successful applicants were told on 3 November.","src":"https://www.tcssydneymarathon.com/sign-up","checked":"2026-10-19"},
   "taipei-2026": {"s":"ballot-closed","note":"Full-marathon places were drawn by lottery in July.","src":"https://www.nownews.com/news/6852972","checked":"2026-10-10"},
   "tokyo-2027": {"s":"ballot-closed","note":"The lottery ran 14–28 August 2026.","src":"https://therunningchannel.com/apply-major-marathons-2027/","checked":"2026-10-10"},
   "valencia-2026": {"s":"ballot-closed","note":"Places were drawn by ballot in January 2026.","src":"https://marathonhandbook.com/heres-how-to-enter-the-2026-valencia-marathon-ballot/","checked":"2026-10-10"},

@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-10T06:03:35Z",
+ "updated": "2026-12-10T06:07:45Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -1096,7 +1096,7 @@
   "prague-2027": {"s":"open","note":"Registration for the spring 2027 season is open.","src":"https://www.runczech.com/en/","checked":"2026-12-10"},
   "rotterdam-2027": {"s":"soldout","note":"All 18,000 marathon entries were taken on 4 November 2026, the day registration opened; a few charity places remain through KWF.","src":"https://nnmarathonrotterdam.nl/en/46th-edition-of-the-nn-marathon-rotterdam-sold-out/","checked":"2026-11-05"},
   "zurich-2027": {"s":"soldout","note":"Marathon and half marathon sold out; the 10K still has places.","src":"https://www.zuerichmarathon.ch/","checked":"2026-10-19"},
-  "geneva-2027": {"s":"open","note":"2027 registration is officially open.","src":"https://generaligenevemarathon.com/en/","checked":"2026-11-11"},
+  "geneva-2027": {"s":"open","note":"2027 registration is officially open.","src":"https://generaligenevemarathon.com/en/","checked":"2026-12-10"},
   "helsinki-2027": {"s":"open","note":"Registration open: €82 until 12 January 2027, then €89.","src":"https://helsinkicityrun.fi/en/helsinkicitymarathon/","checked":"2026-12-10"},
   "warsaw-2027": {"s":"open","note":"Registration for 2027 opened on 28 September 2026.","src":"https://maratonwarszawski.com/en/","checked":"2026-11-09"},
   "eindhoven-2027": {"s":"not-open","note":"Not open yet; interest list on the official website.","src":"https://asmlmarathoneindhoven.nl/en/","checked":"2026-10-19"},

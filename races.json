@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-10T06:07:45Z",
+ "updated": "2026-12-10T06:11:55Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -25,7 +25,7 @@
   ["chicago","Chicago Marathon","Chicago","USA","North America","2027-10-10",1,"ORD",11,15,75,180,"flat","lottery|qualifying|charity","US$260 international · US$250 US residents","M","4:30",52000,"Loop from Grant Park through 29 neighbourhoods. Flat and fast, but tall buildings can upset GPS watches.","20 aid stations, about every 1–2 miles","Gatorade Endurance and water; Maurten gels at one station late in the race","https://www.chicagomarathon.com/"],
   ["nyc","New York City Marathon","New York","USA","North America","2027-11-07",1,"JFK",10,14,250,10,"hilly","lottery|qualifying|charity","$255 NYRR members / $315 non-members","M","4:35",55000,"Point-to-point through all five boroughs from Staten Island over the Verrazzano Bridge to Central Park. Five bridges and a hilly finish.","Water and Gatorade at every mile from mile 3","Gatorade Endurance and water; Maurten gels at selected miles","https://www.nyrr.org/tcsnycmarathon"],
   ["shanghai","Shanghai Marathon","Shanghai","China","Asia","2027-12-05",0,"PVG",8,14,25,5,"flat","lottery","CNY 1,150 international / about CNY 200 domestic","C","4:20",38000,"From the Bund along the Huangpu River to Shanghai Stadium. Flat; candidate Major being assessed.","Water and sports drink about every 2.5 km","Water, sports drink and fruit; energy gels at one or two stations","https://www.shmarathon.com/"],
-  ["valencia","Valencia Marathon","Valencia","Spain","Europe","2027-12-05",1,"VLC",10,14,40,10,"flat","lottery|tour","About €100–150 (rises closer to race day)","","3:55",30000,"Loop through the city ending on a blue floating carpet at the City of Arts and Sciences. One of the fastest courses in the world.","Water and sports drink about every 5 km, with extra water stops in between","Water, isotonic drink and gels at selected stations","https://www.valenciaciudaddelrunning.com/en/marathon/"],
+  ["valencia","Valencia Marathon","Valencia","Spain","Europe","2027-12-05",1,"VLC",10,14,40,10,"flat","lottery|tour","€180 ballot · €80 for the first 10,000 returning 2026 runners (then €180) · €200 waiting list","","3:55",30000,"Loop through the city ending on a blue floating carpet at the City of Arts and Sciences. One of the fastest courses in the world.","Water and sports drink about every 5 km, with extra water stops in between","Water, isotonic drink and gels at selected stations","https://www.valenciaciudaddelrunning.com/en/marathon/"],
   ["amsterdam","Amsterdam Marathon","Amsterdam","Netherlands","Europe","2027-10-17",0,"AMS",10,14,20,0,"flat","open","About €100–150","","4:10",15000,"Starts and ends in the 1928 Olympic Stadium, running along the Amstel river and through the Vondelpark.","Water and sports drink about every 5 km, with extra water stops in between","Maurten Drink Mix and Maurten gels","https://www.tcsamsterdammarathon.eu/"],
   ["frankfurt","Frankfurt Marathon","Frankfurt","Germany","Europe","2027-10-31",1,"FRA",9,13,40,100,"flat","open","€166","","3:55",13000,"Fast city loop that finishes on a red carpet inside the Festhalle exhibition hall.","Water and sports drink about every 5 km, with extra water stops in between","Water, sports drink and fruit; energy gels at one or two stations","https://www.frankfurt-marathon.com/en/"],
   ["paris","Paris Marathon","Paris","France","Europe","2027-04-04",1,"CDG",8,13,290,40,"rolling","lottery|charity|tour","€169","","4:15",50000,"From the Champs-Élysées through the Bois de Vincennes, along the Seine (with tunnels) to the Bois de Boulogne.","Aid every 5 km, with sponge points in between","Water, sugar cubes, dried fruit, bananas and sports drink","https://www.asicsmarathondeparis.com/en/"],
@@ -424,7 +424,7 @@
   "chicago": [260,"USD",250],
   "nyc": [315,"USD"],
   "shanghai": [1150,"CNY",200],
-  "valencia": [125,"EUR"],
+  "valencia": [180,"EUR"],
   "amsterdam": [125,"EUR"],
   "frankfurt": [166,"EUR"],
   "paris": [169,"EUR"],
@@ -1300,6 +1300,7 @@
   "goldcoast": {"src":["https://aims-worldrunning.org/articles/2589-flat-fast-and-scenic.html","https://rundida.com/marathon/gold-coast/"],"checked":"2026-10-13","gain":62,"gainSrc":["https://aims-worldrunning.org/articles/2589-flat-fast-and-scenic.html","https://rundida.com/marathon/gold-coast/"],"gainKind":"sources"}
  },
  "feeFacts": {
+  "valencia": {"price":"€180 ballot · €80 for the first 10,000 returning 2026 runners (then €180) · €200 waiting list","y":2027,"src":"https://www.valenciaciudaddelrunning.com/en/marathon/registration-info/","checked":"2026-12-10"},
   "ottawa": {"price":"CA$202.50 + HST (current price)","y":2027,"src":"https://www.runottawa.ca/races-and-events/ottawa-marathon/","checked":"2026-11-18"},
   "nicecannes": {"price":"From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","y":2027,"src":"https://www.marathon06.com/2027/epreuves/marathon/","checked":"2026-11-18"},
   "miami": {"price":"US$225 general registration (sold out) · US$250 waitlist","y":2027,"src":"https://www.themiamimarathon.com/registration/","checked":"2026-11-09"},

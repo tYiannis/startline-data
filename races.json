@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-11T12:48:15Z",
+ "updated": "2026-12-11T12:53:41Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -1126,7 +1126,7 @@
   "ottawa-2027": {"s":"open","note":"Registration for the 30 May 2027 race is open (current price CA$202.50 + HST).","src":"https://www.runottawa.ca/races-and-events/ottawa-marathon/","checked":"2026-12-11"},
   "paris-2027": {"s":"ballot-closed","note":"Lottery results were announced on 1 October 2026.","src":"https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/50290-paris-marathon-2027-the-date-of-the-city-s-biggest-race-and-the-registration-details","checked":"2026-10-10"},
   "reykjavik-2027": {"s":"open","note":"Registration for 2027 opened the day after the 2026 race.","src":"https://www.rmi.is/en/registration-entry-fee","checked":"2026-12-09"},
-  "riga-2027": {"s":"open","note":"Registration is open; online entry runs until 15 May 2027.","src":"https://rimirigamarathon.com/wp-content/uploads/2026/06/Rimi-Riga-marathon_Rules_2027_16062026.pdf","checked":"2026-11-23"},
+  "riga-2027": {"s":"open","note":"Registration is open for the 16 May 2027 marathon (\"Registration is now open for the marathon\"); online entry runs until 15 May 2027.","src":"https://rimirigamarathon.com/en/registration/","checked":"2026-12-11"},
   "rome-2027": {"s":"open","note":"Registration for the 14 March 2027 race is open (\"Secure your bib\"); 2026 sold out.","src":"https://www.runromethemarathon.com/en/","checked":"2026-12-09"},
   "stockholm-2027": {"s":"open","note":"Registration open; the price rises in four periods (SEK 1,295 → 1,495 → 1,795 → 1,995).","src":"https://stockholmmarathon.se/eng/eng-lopare/","checked":"2026-12-09"},
   "sydney-2027": {"s":"ballot-closed","note":"The ballot closed on 19 October 2026; successful applicants were told on 3 November.","src":"https://www.tcssydneymarathon.com/sign-up","checked":"2026-10-19"},
@@ -1317,7 +1317,7 @@
   "antwerp": {"price":"€115","y":2027,"note":"current price (was €105 on 21 October), plus a 7% service fee; may rise with demand","src":"https://antwerpmarathon.com/en/edition-2027","checked":"2026-11-30"},
   "frankfurt": {"price":"€166","y":2026,"note":"late-registration price; the marathon is now sold out (waiting list)","src":"https://www.frankfurt-marathon.com/anmeldelink-2026/","checked":"2026-10-14"},
   "reykjavik": {"price":"ISK 17,000 → 21,240","y":2027,"note":"early price until 23 April 2027; ISK 25,490 at the expo","src":"https://www.rmi.is/en/pricelist","checked":"2026-11-30"},
-  "riga": {"price":"€61 → €71 → €80 → €89","y":2027,"note":"€61 until 31 Dec 2026, then rising in steps until race week","src":"https://rimirigamarathon.com/en/registration/","checked":"2026-12-07"},
+  "riga": {"price":"€61 → €71 → €80 → €89","y":2027,"note":"€61 until 31 Dec 2026, €71 1 Jan–28 Feb, €80 1 Mar–30 Apr, €89 1–13 May 2027 (organiser's entry-fee table)","src":"https://rimirigamarathon.com/en/registration/","checked":"2026-12-11"},
   "sansebastian": {"price":"€59 → €69 → €79 → €89 → €95","y":2026,"note":"rises as places sell; plus €5 one-day licence","src":"https://zurichmaratonsansebastian.com/precios/","checked":"2026-12-07"},
   "seville": {"price":"€82.10 · €97.10 from the waiting list","y":2027,"note":"plus €5 one-day athletics licence","src":"https://www.zurichmaratonsevilla.es/en/zms-registrations","checked":"2026-11-18"},
   "geneva": {"price":"CHF 119","y":2027,"note":"current price, including VAT; plus a CHF 5.60 service fee","src":"https://in.njuko.com/generali-geneve-marathon-2027-1782304695994","checked":"2026-12-07"},

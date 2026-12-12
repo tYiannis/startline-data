@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-12T06:47:37Z",
+ "updated": "2026-12-12T07:55:20Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -356,6 +356,7 @@
   "nyc": ["Javits Center","429 11th Ave, Hudson Yards, New York",null,"Bring photo ID and your registration confirmation."],
   "shanghai": ["Shanghai World Expo Exhibition & Convention Center (North Plaza)","850 Bocheng Rd, Pudong, Shanghai",[-3,-1],"Book a collection time slot on the race website or app first."],
   "valencia": ["Feria Valencia","Av. de les Fires, Valencia",[-3,-1],"No bib collection on race day. Avoid 12–2 pm and 6–7 pm."],
+  "copenhagen": ["Royal Arena (Copenhagen Marathon Expo)","Royal Arena, Copenhagen · by Field's shopping centre, reached by metro",null,"New venue from 2027: bib collection and the expo (with Løberen); up to 40,000 visitors are expected over four days."],
   "amsterdam": ["RAI Amsterdam","Europaplein 24, Amsterdam",null,""],
   "frankfurt": ["Messe Frankfurt","Ludwig-Erhard-Anlage 1, Frankfurt",null,"Same venue as the Festhalle finish."],
   "hamburg": ["Hamburg Messe, Hall A3","Messeplatz 1, Hamburg",[-2,-1],"Free entry."],
@@ -1112,7 +1113,7 @@
   "brighton-2027": {"s":"soldout","note":"General entry is sold out; charity places are still available.","src":"https://www.londonmarathonevents.co.uk/brighton-marathon-weekend","checked":"2026-10-27"},
   "capetown-2027": {"s":"ballot-closed","note":"The 2027 ballot closed on 24 June 2026. First race as a World Marathon Major.","src":"https://www.capetownmarathon.com/","checked":"2026-12-12"},
   "chicago-2027": {"s":"ballot-closed","note":"Applications closed on 29 October 2026. Drawing results are emailed on 8 December; selected runners must pay by 15 December.","src":"https://www.chicagomarathon.com/apply/","checked":"2026-12-08"},
-  "copenhagen-2027": {"s":"ballot-closed","note":"New for 2027: places were drawn by lottery (80,937 applied for 35,000 places).","src":"https://copenhagenmarathon.dk/en/massive-interest-in-copenhagen-marathon-more-than-80000-runners-apply-for-an-entry/","checked":"2026-10-10"},
+  "copenhagen-2027": {"s":"ballot-closed","note":"New for 2027: places were drawn by lottery (80,937 applied for 35,000 places); the organiser now calls the 2027 race sold out. Sign-up is with a lottery voucher; travel packages from official tour operators still include guaranteed entries.","src":"https://copenhagenmarathon.dk/en/","checked":"2026-12-12"},
   "frankfurt-2027": {"s":"open","note":"Registration for 2027 opened on 23 October 2026.","src":"https://www.frankfurt-marathon.com/en/","checked":"2026-12-10"},
   "doha-2027": {"s":"soldout","note":"The marathon is sold out (as are the 21 km, 10 km and 5 km); only the 42 km team relay still has places.","src":"https://dohamarathonooredoo.com/en/","checked":"2026-12-07"},
   "edinburgh-2027": {"s":"open","note":"Entries are open (standard entry from £84.50); it has sold out every year since 2008.","src":"https://www.edinburghmarathon.com/marathon/event-information","checked":"2026-12-09"},

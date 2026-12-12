@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-12T06:39:58Z",
+ "updated": "2026-12-12T06:47:37Z",
  "note": "Startline race data. Edit, validate (tools/check-races.sh) and publish; the app picks up newer copies by the 'updated' timestamp.",
  "races": [
   ["nicecannes","Nice–Cannes Marathon","Nice","France","Europe","2027-11-07",1,"NCE",14,18,100,13,"flat","open|tour","From €65 (first 1,000 entries), plus €1 for the Alpes-Maritimes food bank","","4:20",8000,"Point to point along the French Riviera: from the Promenade des Anglais in Nice, along the coast between the sea and the palm trees, to the finish on the Croisette in Cannes, opposite the Palais des Festivals.","Refreshment stations along the course","Ask the organiser which gels and food are offered","https://www.marathon06.com/"],
@@ -79,7 +79,7 @@
   ["ottawa","Ottawa Marathon","Ottawa","Canada","North America","2027-05-30",1,"YOW",12,19,40,70,"flat","open","CA$202.50 + HST (current price)","","4:20",3500,"Flat loop along the Rideau Canal and into Gatineau, past Parliament Hill.","Water and sports drink about every 5 km, with extra water stops in between","Water, sports drink and fruit; energy gels at one or two stations","https://www.runottawa.ca/"],
   ["vancouver","Vancouver Marathon","Vancouver","Canada","North America","2027-05-02",1,"YVR",11,14,250,20,"rolling","open","CA$210 with shirt (CA$10 less without), plus taxes and online fees","","4:20",5000,"From Queen Elizabeth Park through downtown and around the Stanley Park seawall.","Water and sports drink about every 5 km, with extra water stops in between","Water, sports drink and fruit; energy gels at one or two stations","https://bmovanmarathon.ca/"],
   ["buenosaires","Buenos Aires Marathon","Buenos Aires","Argentina","Latin America","2027-09-19",0,"EZE",12,16,20,20,"flat","open","About US$100 (international)","","4:05",10000,"Very flat, fast course past the Obelisco, Plaza de Mayo and Puerto Madero.","Water and sports drink about every 5 km, with extra water stops in between","Water, sports drink and fruit; energy gels at one or two stations","https://www.maratondebuenosaires.com/"],
-  ["osaka","Osaka Marathon","Osaka","Japan","Asia","2027-02-28",1,"KIX",6,10,40,10,"flat","lottery|charity","About ¥17,000","","4:35",32000,"Flat loop from Osaka Castle through the city's districts. Cold, fast conditions.","Water and sports drink about every 2.5 km","Water, sports drink and local snacks","https://www.osaka-marathon.com/"],
+  ["osaka","Osaka Marathon","Osaka","Japan","Asia","2027-02-28",1,"KIX",6,10,40,10,"flat","lottery|charity","¥16,000 Japan · US$145 overseas (plus a 6% administration fee)","","4:35",32000,"Flat loop from Osaka Castle through the city's districts. Cold, fast conditions.","Water and sports drink about every 2.5 km","Water, sports drink and local snacks","https://www.osaka-marathon.com/"],
   ["seoul","Seoul Marathon","Seoul","South Korea","Asia","2027-03-21",0,"ICN",2,8,30,30,"flat","qualifying","US$150 overseas","","4:05",20000,"Flat course from Gwanghwamun Square to the Olympic Stadium. Fast elite field.","Water and sports drink about every 5 km, with extra water stops in between","Water, sports drink and fruit; energy gels at one or two stations","https://en.seoul-marathon.com/"],
   ["hongkong","Hong Kong Marathon","Hong Kong","China","Asia","2027-01-17",1,"HKG",14,17,400,20,"hilly","lottery","About HK$400–600","","5:00",10000,"Tough course with long bridge climbs and tunnels, from Tsim Sha Tsui to Victoria Park.","Water and sports drink about every 5 km, with extra water stops in between","Water, sports drink and fruit; energy gels at one or two stations","https://www.hkmarathon.com/"],
   ["singapore","Singapore Marathon","Singapore","Singapore","Asia","2027-12-05",0,"SIN",25,26,50,10,"flat","open","About SGD 100–160","","5:30",13000,"Pre-dawn start through the Marina Bay area. Very hot and humid.","Water and sports drink about every 2 km, with cooling sponges","Water, sports drink and fruit; energy gels at one or two stations","https://www.singaporemarathon.com/"],
@@ -482,7 +482,7 @@
   "ottawa": [202.5,"CAD"],
   "vancouver": [210,"CAD"],
   "buenosaires": [100,"USD"],
-  "osaka": [17000,"JPY"],
+  "osaka": [145,"USD",16000,"JPY"],
   "seoul": [150,"USD"],
   "hongkong": [500,"HKD"],
   "singapore": [130,"SGD"],
@@ -1127,7 +1127,7 @@
   "london-2027": {"s":"ballot-closed","note":"The ballot ran 24 April – 1 May 2026 and results were sent on 9 July; a limited number of charity places are still available. For 2027 only, the race is held over two days (Saturday 24 and Sunday 25 April) for 100,000 runners.","src":"https://www.londonmarathonevents.co.uk/ballot","checked":"2026-12-12"},
   "malta-2027": {"s":"open","note":"Registration for the 28 February 2027 race is open.","src":"https://www.maltamarathon.com/","checked":"2026-12-11"},
   "manchester-2027": {"s":"soldout","note":"General entry sold out in April 2026, about ten days after places were released.","src":"https://the5krunner.com/2026/08/27/manchester-marathon-2027/","checked":"2026-10-10"},
-  "osaka-2027": {"s":"ballot-closed","note":"Lottery results were sent on 28 September 2026.","src":"https://www.osaka-marathon.com/2027/en/runner/entry/admission/","checked":"2026-10-10"},
+  "osaka-2027": {"s":"ballot-closed","note":"General entry was a lottery (applications 28 July – 28 August 2026; results sent 28 September). Charity entry (first come, first served) closed on 19 October.","src":"https://www.osaka-marathon.com/2027/en/runner/entry/admission/","checked":"2026-12-12"},
   "ottawa-2027": {"s":"open","note":"Registration for the 30 May 2027 race is open (current price CA$202.50 + HST).","src":"https://www.runottawa.ca/races-and-events/ottawa-marathon/","checked":"2026-12-11"},
   "paris-2027": {"s":"ballot-closed","note":"Places were drawn by lottery (applications 8–30 September 2026; results from 1 October).","src":"https://www.asicsmarathondeparis.com/fr/reglement","checked":"2026-12-11"},
   "reykjavik-2027": {"s":"open","note":"Registration for 2027 opened the day after the 2026 race.","src":"https://www.rmi.is/en/registration-entry-fee","checked":"2026-12-09"},
@@ -1306,6 +1306,7 @@
   "goldcoast": {"src":["https://aims-worldrunning.org/articles/2589-flat-fast-and-scenic.html","https://rundida.com/marathon/gold-coast/"],"checked":"2026-10-13","gain":62,"gainSrc":["https://aims-worldrunning.org/articles/2589-flat-fast-and-scenic.html","https://rundida.com/marathon/gold-coast/"],"gainKind":"sources"}
  },
  "feeFacts": {
+  "osaka": {"price":"¥16,000 Japan · US$145 overseas (plus a 6% administration fee)","y":2027,"note":"individual general entry, paid only if drawn; groups of 2–7 pay ¥16,500 / US$150 each","src":"https://www.osaka-marathon.com/2027/en/runner/entry/admission/","checked":"2026-12-12"},
   "taipei": {"price":"TWD 2,200 (lottery entry) · TWD 9,999 guaranteed entry (1,000 places)","y":2026,"note":"from the official 2026 race rules","src":"https://www.taipeicitymarathon.com/REGULATION202612.php","checked":"2026-12-11"},
   "hannover": {"price":"€115 (final price tier, entries 4,001–7,000)","y":2027,"note":"the organiser's entry page (runalysis quota widget) shows tiers 1–3 closed and tier 4 current","src":"https://www.marathon-hannover.de/anmeldung/anmeldung.html","checked":"2026-12-11"},
   "valencia": {"price":"€180 ballot · €80 for the first 10,000 returning 2026 runners (then €180) · €200 waiting list","y":2027,"src":"https://www.valenciaciudaddelrunning.com/en/marathon/registration-info/","checked":"2026-12-10"},
